@@ -1,4 +1,4 @@
-# Real-time Air Quality Forecasting System using Deep Learning and Docker
+# Real-time Air Quality Forecasting System with Deep Learning
 
 ![dashboard_1](images/dashboard_1.png)
 ![dashboard_2](images/dashboard_2.png)
